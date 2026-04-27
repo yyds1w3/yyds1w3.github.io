@@ -1,3 +1,12 @@
+---
+title: "ACM笔记"
+pubDate: 2026-04-27 20:32
+categories: ['Codeforces']
+description: "ACM笔记"
+slug: "ACM notebook"
+draft: false
+---
+
 ## 开头
 
 ### 刷题的作用
