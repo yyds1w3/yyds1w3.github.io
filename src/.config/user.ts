@@ -28,7 +28,8 @@ export const userConfig: Partial<UserConfig> = {
       { name: 'Archive', href: '/archive' },
       { name: 'Categories', href: '/categories' },
       { name: 'About', href: '/about' },
-      { name: 'Friend', href: '/friend'}
+      { name: 'Friend', href: '/friend'},
+      { name: '小店', href: '/shop/' },
     ],
     
     // 底部文字
